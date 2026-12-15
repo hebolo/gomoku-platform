@@ -1,71 +1,6 @@
 // 格子边长50px，左上角第一个点坐标(50,50)
 // 画布边长800px
 
-var canvas = document.getElementById("canvas");
-var ctx = canvas.getContext("2d");
-
-/*
-// 横线
-for (let i = 1; i <= 15; i++) {
-    ctx.beginPath();
-    ctx.moveTo(50,50*i);
-    ctx.lineTo(750,50*i);
-    ctx.stroke();
-}
-
-// 竖线
-for (let i = 1; i <= 15; i++) {
-    ctx.beginPath();
-    ctx.moveTo(50*i,50);
-    ctx.lineTo(50*i,750);
-    ctx.stroke();
-}
-
-// 粗点
-ctx.beginPath();
-ctx.arc(200,200,5,0,2*Math.PI);
-ctx.fill();
-
-ctx.beginPath();
-ctx.arc(600,200,5,0,2*Math.PI);
-ctx.fill();
-
-ctx.beginPath();
-ctx.arc(400,400,5,0,2*Math.PI);
-ctx.fill();
-
-ctx.beginPath();
-ctx.arc(200,600,5,0,2*Math.PI);
-ctx.fill();
-
-ctx.beginPath();
-ctx.arc(600,200,5,0,2*Math.PI);
-ctx.fill();
-
-
-// 落子
-canvas.onmousedown = (e) => {
-    let x = e.offsetX;
-    let y = e.offsetY;
-    ctx.beginPath();
-    ctx.arc(x,y,20,0,2*Math.PI);
-    ctx.fill();
-}
-
-// ctx.beginPath();
-// ctx.moveTo(50,50);
-
-
-// ctx.fillRect(0,0,800,800);
-
-// ctx.lineTo(100,100);
-// ctx.fill();
-// ctx.stroke();
-
-*/
-
-
-// src/canvas/drawBoard.js
 import { BLACK, EMPTY, BOARD_SIZE } from '../game/constants.js';
 
 const PADDING = 50;
@@ -140,7 +75,7 @@ export function drawBoard(ctx, board, lastMove = null) {
     const y = padding + row * cell;
     ctx.beginPath();
     ctx.arc(x, y, 5, 0, 2 * Math.PI);
-    ctx.fillStyle = 'ff0000';
+    ctx.fillStyle = '#ff0000';
     ctx.fill();
   }
 }
